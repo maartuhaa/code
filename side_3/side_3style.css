@@ -1,0 +1,33 @@
+body {
+    background-color: #f4e1c6;
+}
+
+.click {
+    display: flex;
+    justify-content: center;
+    font-size: 2.5vw;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background: #C2B280;
+    color: rgb(0, 0, 0);
+    border-radius: 2vw;
+    border: 0.5vw solid;
+}
+
+.navbar button {
+    background: none;
+    border: none;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.finish {
+    width: 70%;
+    position: relative;
+    left: 15%;
+}

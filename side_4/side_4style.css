@@ -1,0 +1,70 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background: #C2B280;
+    color: rgb(0, 0, 0);
+    border-radius: 2vw;
+    border: 0.5vw solid ;
+}
+
+.navbar button {
+    background: none;
+    border: none;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+    font-size: 16px;
+}
+
+h1{
+    padding: 20vw;
+    margin-left: 8vw;
+    color: rgb(165, 165, 165);
+    font-size: 1.5vw;
+}
+
+.finish-button{
+    display: flex;
+    justify-content: center; 
+    text-align: center;
+    display: inline-block;
+    background: #287914;
+    color: rgb(194, 194, 194);
+    font-size: 1.5vw;
+    border-radius: 0.26vw;
+    text-decoration: none;
+    position: absolute;
+    top: 62%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 0.3vw solid #D4AF37;
+}
+
+.video-background {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: -1000;
+    overflow: hidden;
+}
+
+#myVideo {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: -1000;
+    transform: translateX(-50%) translateY(-50%);
+}
+
+.content {
+    position: relative;
+    z-index: 1;
+}

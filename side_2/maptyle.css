@@ -1,0 +1,132 @@
+body {
+    background-color: #f4e1c6  ;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.3vw;
+    background: #C2B280;
+    color: rgb(0, 0, 0);
+    border-radius: 2vw;
+    border: 0.5vw solid;
+    font-size: 1.2vw;
+}
+
+.navbar button {
+    background: none;
+    border: none;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+    font-size: 1.2vw;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: black;
+    display: flex;
+    align-self: center;
+  
+}
+.map-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2vw;
+    justify-items: center;
+    padding: 2vw;
+}
+
+.map-piece {
+    position: relative;
+    width: 20vw;
+    height: auto;
+    text-align: center;
+}
+
+.map-piece img {
+    filter: brightness(50%);
+}
+
+.map-piece.revealed img {
+    filter: brightness(100%);
+}
+
+.overlay img {
+    filter: brightness(100%);
+    top: 40%;
+
+}
+
+.overlay {
+    position: absolute;
+    color: white;
+    font-size: 16px;
+    text-align: center;
+    width: 90%;
+    top: 30%;
+    left: 5%;
+}
+
+.overlay img {
+    top: 30%;
+    left: 5%;
+}
+
+input {
+    display: block;
+    margin: 10px auto;
+    padding: 5px;
+    width: 70%;
+    text-align: center;
+    border-radius: 5px;
+    border: 1px solid #333;
+}
+
+button {
+    background-color: #8b4513;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+
+.task-text {
+    position: absolute;
+    top: 15%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgb(255, 238, 238);
+    font-size: 2vw;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.hidden {
+    display: none;
+}
+
+
+.popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    border-radius: 2vw;
+    padding: 2vw;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    z-index: 10;
+}
+
+
+.dark-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 5;
+}

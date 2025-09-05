@@ -1,0 +1,29 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+.start-button {
+    display: flex;
+    justify-content: center; 
+    text-align: center;
+    display: inline-block;
+    background: #196A0B;
+    color: white;
+    font-size: 6vw;
+    font-family: "Jersey 25", sans-serif;
+    border-radius: 0.26vw;
+    text-decoration: none;
+    position: absolute;
+    top: 90%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 0.5vw solid #D4AF37;
+    width: 20vw;
+    height: 6vw;
+}
+
+body {
+    background-image: url("./Frame\ 1.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}

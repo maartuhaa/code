@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escape Room</title>
+    <link rel="stylesheet" href="maptyle.css">
+</head>
+
+<body>
+
+    <div class="navbar">
+        <button onclick="goBack()">Back</button>
+        <h2>Treasure Seekers</h2>
+        <a href="../side_3/side_3index.html">Go Next</a>
+    </div>
+
+    <div class="map-container">
+        <div class="map-piece" id="piece1">
+            <img src="biter_av_map/map_1.png" width="100%">
+            <h1 class="task-text">Find the treasure!</h1>
+            <div class="overlay">
+                <p>Click on the correct chest</p>
+                <img src="picture/chest-removebg-preview.png" onclick="checkChest(1)" width="80vw">
+                <img src="picture/chest-removebg-preview.png" onclick="checkChest(2)" width="80vw">
+                <img src="picture/chest-removebg-preview.png" onclick="checkChest(3)" width="80vw">
+            </div>
+
+        </div>
+
+        <div class="map-piece" id="piece2">
+            <img src="biter_av_map/map_2.png" width="100%">
+
+            <h1 class="task-text">Guess the number.......</h1>
+
+            <div class="overlay">
+                <P>(1-10)</P>
+                <input type="number" id="numberGuess">
+                <button onclick="checkNumber()">OK</button>
+            </div>
+        </div>
+
+        <div class="map-piece" id="piece3">
+            <img src="biter_av_map/map_3.png" width="100%">
+
+            <h1 class="task-text">Solve the riddle</h1>
+            <div class="overlay">
+                <p>What has keys but can't open doors?</p>
+                <input type="text" id="riddleAnswer" class="en">
+                <button onclick="checkRiddle()">OK</button class="en">
+            </div>
+        </div>
+
+        <div class="map-piece" id="piece4">
+            <img src="biter_av_map/map_4.png" width="100%">
+
+            <h1 class="task-text">Count the objects</h1>
+            <div class="overlay">
+                <img src="picture/object_4-removebg-preview.png" alt="" width="20vw">
+                <img src="picture/object_4-removebg-preview.png" alt="" width="15vw">
+                <img src="picture/object_4-removebg-preview.png" alt="" width="19vw">
+                <img src="picture/object_4-removebg-preview.png" alt="" width="14vw">
+                <img src="picture/object_4-removebg-preview.png" alt="" width="15vw">
+                <img src="picture/object_4-removebg-preview.png" alt="" width="20vw">
+                <img src="picture/object_4-removebg-preview.png" alt="" width="20vw">
+                <img src="picture/object_4-removebg-preview.png" alt="" width="15vw">
+                <img src="picture/object_4-removebg-preview.png" alt="" width="15vw">
+                <img src="picture/object_4-removebg-preview.png" alt="" width="18vw">
+                <input type="number" id="countObjects">
+                <button onclick="checkObjects()">OK</button>
+            </div>
+        </div>
+
+        <div class="map-piece" id="piece5">
+            <img src="biter_av_map/map_5.png" width="100%">
+
+            <h1 class="task-text">Find the connection</h1>
+            <div class="overlay">
+                <p>Which objects are related?</p>
+                <p>Chest, sword, ship, map</p>
+
+                <input type="text" id="connection">
+                <button onclick="checkConnection()">OK</button>
+            </div>
+        </div>
+
+        <div class="map-piece" id="piece6">
+            <img src="biter_av_map/map_6.png" width="100%">
+            <div class="task-text">Odd one out</div>
+            <div class="overlay">
+                <img src="picture/emjis/ancho.png" alt="" width="50vw">
+                <img src="picture/emjis/basketball.png" alt="" width="50vw">
+                <img src="picture/emjis/Map-removebg-preview.png" alt="" width="50vw">
+                <img src="picture/emjis/swords.png" alt="" width="50vw">
+                <input type="text" id="oddOneOut">
+                <button onclick="checkOddOne()">OK</button>
+            </div>
+        </div>
+
+        <div id="popup" class="hidden popup">
+            <p id="popup-text"></p>
+            <button onclick="closePopup()">OK</button>
+        </div>
+        <div id="overlay" class="hidden overlay"></div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
